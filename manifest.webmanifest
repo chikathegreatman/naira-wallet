@@ -1,0 +1,11 @@
+{
+  "name": "Naira Wallet",
+  "short_name": "Naira Wallet",
+  "description": "A private personal finance wallet that works offline after installation.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f5",
+  "theme_color": "#123f34",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
